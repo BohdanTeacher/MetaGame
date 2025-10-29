@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Змійка (Розширювана версія)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Змійка</h1>
+        <div class="game-info">
+            <span>Рахунок: <span id="score">0</span></span>
+            <span>Рівень: <span id="level">1</span></span>
+        </div>
+        <div id="game-board"></div>
+        <div id="game-over-screen" class="hidden">
+            <h2>Гру завершено</h2>
+            <p>Ваш фінальний рахунок: <span id="final-score">0</span></p>
+            <button id="restart-button">Спробувати ще раз</button>
+        </div>
+    </div>
+    <script src="script.js" defer></script>
+</body>
+</html>
